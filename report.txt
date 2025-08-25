@@ -1,0 +1,20 @@
+
+===== SUMMARY REPORT =====
+Sayan - 85
+Krishna - 95
+Ritam - 99
+Abir - 100
+Anuj - 91
+---------------------------
+Average Score: 94.00
+Highest Score: 100
+Lowest Score : 85
+
+Grade Distribution:
+A (90–100): 4
+B (80–89) : 1
+C (70–79) : 0
+D (60–69) : 0
+F (<60)   : 0
+
+Top Performer(s): Abir 
